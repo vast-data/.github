@@ -29,6 +29,7 @@ The [VAST AI Operating System](https://www.vastdata.com/platform/ai-os) unifies 
 - **[VAST Management System MCP](https://github.com/vast-data/vast-admin-mcp)**: MCP server for AI assistants to monitor and manage VAST clusters
 - **[DataEngine CLI](https://github.com/vast-data/dataengine-cli)**: CLI to manage VAST DataEngine functions, pipelines, triggers, and compute resources
 - **[Database SDK](https://github.com/vast-data/vastdb_sdk)**: Python SDK for VAST Database and Catalog via PyArrow-compatible operations
+- **[Orbit](https://github.com/vast-data/Orbit)**: Complete data science toolkit for VAST Database. Scikit-learn-like API with SQL/Python flexibility.
 - **[Database Connectors](https://github.com/vast-data/vast-db-connectors)**: VAST Connector for third-party query engines (Trino and Spark)
 - **[Arrow Database Connectivity](https://github.com/vast-data/vastdb-adbc-driver)**: Arrow database driver to query VAST Database
 - **[Ansible](https://github.com/vast-data/vast-ansible)**: Ansible modules to automate VAST infrastructure with idempotent, declarative modules for views, policies, authentication, and networking
