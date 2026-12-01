@@ -19,9 +19,9 @@ The [VAST AI Operating System](https://www.vastdata.com/platform/ai-os) unifies 
 - **[DataEngine Pipelines](https://github.com/vast-data/dataengine-pipelines)**: Collection of reference pipelines that run on VAST DataEngine
 - **[Code Snippets](https://github.com/vast-data/vast-code-snippets)**: Collection of useful code snippets to build on VAST
 
-### Application Stacks
-- **[Video Search and Summary](https://github.com/vast-data/cosmos-labs/tree/main/dataengine-vss-blueprint)**: Build video ingestion and retrieval pipelines. Repo demonstrates how to use data pipeline and vector database for AI applications
-- **[Document Research Assistant](https://github.com/vast-data/cosmos-labs/tree/main/dataengine-research-assistant-blueprint)**: Build document ingestion and retrieval. Repo demonstrates how to use data pipeline and vector database for document based AI applications
+### Foundation Stacks
+- **[Video Search and Summary](https://github.com/vast-data/vss-blueprint)**: Build video ingestion and retrieval pipelines. Repo demonstrates how to use data pipeline and vector database for AI applications
+- **[Document Research Assistant](https://github.com/vast-data/vast-research-assistant-agent)**: Build document ingestion and retrieval. Repo demonstrates how to use data pipeline and vector database for document based AI applications
 
 ## SDKs and Tools
 - **[Python SDK](https://github.com/vast-data/vastpy)**: Python SDK for VAST Management System (VMS)
